@@ -1,0 +1,3 @@
+The calculator is built as a menu-driven, console-based application that allows users to choose from various mathematical operations. Python libraries such as math, numpy, and sympy are utilized for high-precision computation, matrix manipulation, and symbolic integration. By structuring each operation as a modular component, the project ensures maintainability, clarity, and ease of expansion.
+
+This project demonstrates the practical application of Python as a scientific computing tool and serves as a foundational step toward building more advanced interfaces such as GUI-based or web-based scientific calculators. It highlights the importance of computational thinking, algorithm design, and the use of scientific libraries in solving real-world mathematical problems.
